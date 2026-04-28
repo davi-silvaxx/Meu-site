@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Quiz para programadores</title>
+    <meta name="description" content="Um quiz interativo para testar seus conhecimentos">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+    <h1>Quiz interativo para programadores</h1>
+    <p>Teste seus conhecimentos de programação e veja qual pontuação você consegue fazer!</p>
+</header>
+
+<main>
+
+    <!-- Introdução -->
+    <section>
+        <h2>Sobre esse quiz</h2>
+
+        <p><strong>Esse quiz</strong> foi desenvolvido para testar seus conhecimentos em programação, como linguagens de programação, conceitos básicos e mais.</p>
+
+        <p>Você encontrará diferentes tipos de perguntas, incluindo múltipla escolha, texto e datas. <br>
+        Desafie-se com este quiz!</p>
+
+        <p>
+            Você poderá encontrar alguns acrônimos como 
+            <abbr title="HyperText Markup Language">HTML</abbr> e 
+            <abbr title="Cascading Style Sheets">CSS</abbr>, que são comumente usados em questões relacionadas ao desenvolvimento web.
+        </p>
+    </section>
+
+    <!-- Pergunta 1 -->
+    <section>
+        <h2>Pergunta 1: Qual linguagem é usada para estruturar páginas web?</h2>
+
+        <form>
+            <input type="radio" id="p1a" name="pergunta1" value="Python">
+            <label for="p1a">Python</label><br>
+
+            <input type="radio" id="p1b" name="pergunta1" value="HTML">
+            <label for="p1b">HTML</label><br>
+
+            <input type="radio" id="p1c" name="pergunta1" value="Javascript">
+            <label for="p1c">Javascript</label><br>
+
+            <input type="radio" id="p1d" name="pergunta1" value="Ruby">
+            <label for="p1d">Ruby</label>
+        </form>
+    </section>
+
+    <!-- Pergunta 2 -->
+    <section>
+        <h2>Pergunta 2: Na URL https://www.google.com o trecho "google.com" é o ___</h2>
+
+        <form>
+            <input type="text" id="p2" name="pergunta2" placeholder="Digite a sua resposta">
+        </form>
+    </section>
+
+    <!-- Pergunta 3 -->
+    <section>
+        <h2>Pergunta 3: Escreva um exemplo de senha forte</h2>
+
+        <form>
+            <input type="password" id="p3" name="pergunta3" placeholder="Digite uma senha...">
+        </form>
+    </section>
+
+    <!-- Pergunta 4 -->
+    <section>
+        <h2>Pergunta 4: Em que ano o HTML lançou sua primeira versão?</h2>
+
+        <form>
+            <input type="date" id="p4" name="pergunta4">
+        </form>
+    </section>
+
+    <!-- Pergunta 5 -->
+    <section>
+        <h2>Pergunta 5: Quais dessas tecnologias são consideradas linguagens de programação?</h2>
+
+        <form>
+            <input type="checkbox" id="p5a" name="pergunta5" value="Javascript">
+            <label for="p5a">Javascript</label><br>
+
+            <input type="checkbox" id="p5b" name="pergunta5" value="HTML">
+            <label for="p5b">HTML</label><br>
+
+            <input type="checkbox" id="p5c" name="pergunta5" value="Java">
+            <label for="p5c">Java</label><br>
+
+            <input type="checkbox" id="p5d" name="pergunta5" value="CSS">
+            <label for="p5d">CSS</label>
+        </form>
+    </section>
+
+    <!-- Pergunta 6 -->
+    <section>
+        <h2>Pergunta 6: Faça o upload de um arquivo contendo código HTML</h2>
+
+        <form>
+            <input type="file" id="p6" name="pergunta6">
+        </form>
+    </section>
+
+    <!-- Pergunta 7 -->
+    <section>
+        <h2>Pergunta 7: Selecione o atributo do input que define o seu tipo</h2>
+
+        <form>
+            <select name="pergunta7" id="p7">
+                <option value="id">id</option>
+                <option value="type">type</option>
+                <option value="placeholder">placeholder</option>
+            </select>
+        </form>
+    </section>
+
+    <!-- Pergunta 8 -->
+    <section>
+        <h2>Pergunta 8: Qual linguagem de programação é representada pelo logotipo abaixo?</h2>
+
+        <figure>
+            <img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAARMAAAC3CAMAAAAGjUrGAAAAwFBMVEX////tICUOisgAg8UAhsYAiMfrAAAAgsQAgMTtHSIAisftFx3sBhD6/f2Hvd3z+fvtERjrLzTk8far0ObN5PD89vbsSEvxlZbqAAbc7PS21+pXptOZxuIAfMLV6fPC3u04mc1Hn8/419fzo6XuW171w8T2zs/ucXL41tb1vL377u743t7sQkUok8twsthmrNWSwt/0qqrwfoHuZWfxiIrrJSvsNjvtXF7rMTTwjY7sRknypKbxmpz0s7V8uNuezuQxtGadAAAH0ElEQVR4nO2bC3eaShDHBRZWUR4CSeURHknz0gA2bXpvexvy/b/V3V18oFXTpEkW2fm15+SA6BknszP/2dn0egAAAAAAAAAAAAAAAAAAAAAAAId45G1AC/n1hbcF7ePyjrcF7eNGm/I2oXWca5e8TWgdV9oFbxNax6V2z9uE1nGhfeVtQuu4Hn3mbULreLDBJ1uca0NYO1t8s23IsZucSIMRiPtNLkaSdsPbiHYxlQYD6YS3Fe3i2pYgnWxyq0mwdDaZaQNpCOqkyfRhAGGyyfT7UJJGkE0azMbEJcPvUHTWXNrEJQN7xtuOFvGLpFdpoF3xtqNFXJMiLA0m4JIV09MRccnQ3i450y8XoqaXK8mmLpHON+6e3H5+uOVkEXceaSqRhg8b6fXm3tbuRQ2S3g+aSohLmlOd21NNG4ubXFh2lexxwyWPY83WvvEziTN1dpXsu7VLbr9PBrYk7txrOraZS05XmeP8M8kuk3/EHY/OSLGhLvm5cskPbUiU2yeeRvHlxq5dcrq8Mb2bEOU2Enfd9K5GgzqXLG9cjmgXKAnc8syGzCXDu+XC+UJ1ynAsbirpTR/Ywln7oHbJvwK7pPeZVZz15sAl6wIHAi+c3icm1aTV+ZspE/hC7xXMJswlk1XV/UrDZvSDp028ubbr/Lq8vmIrZ8jTJN5MbVZzJqvdgTpMBNZq9WyLKJPr5XXtI7HHGJ9Y56etwoQVHWkkch2ufTJYHw7+wnw0EbkQ9x4nG0un96v2idBH7ae01bHXlfeC+WR4euAt3YfW4sahisdarggt2Zhma4TFrFa1g+8cTeLPtxGRaOs6M2Z6RXAhe/IwkCbr8c03pmuJU84PvKfzEEnSOAi7WDzS8CdHk/hzP2qKtOtFoEz+42gSf+6GjfQxndQZZTASdvhHmQ4Hk7UDHherR+xGkKSUZp25HtWBIvEzqA1caJN1RjlZ1GOxhRvJs9q656n3lYRfPL3eP809kx/17Fj4k48/G39NfCLR1WOLe6JgwXT8a33B2mOxdwwY08YslKpZwQVKzayxa6I1xxsic77ywonWGG+IzfmyGb6c7DlVYDmO84EGccEyNi6XGeTraLBjr8CvctTHKC+89zeMC4bvmqUZWLteu9IedkSJ8xQkQRSqCsJhB4MljkIFF8lOhxDGdwcGPFaFZYQ6FipepffPsmT/A/fPiDVXkeV+h5zimLmClCw+8Mjs2d6vVGU1N5576khwCoRUGYUvepNhxa67cSfGsqy4ex4/MlyEZAIy/+xxw/GCqMhy3I82g8LIZVnN3sHAj8c/U2WGkppBvC/BWk5MyktVZjnCGCuK0i9/ezQjH9SRxTPXMV075JeMFIyRnmdhWVSVyaiKMkxzmbzAPEHBWE1Lc0c2JT5R9X1OPTKMxKS/fkVBxDcEpKIN6C1EfKHIeVaarufsjgW2dtKPNf1dMZw4eDILEhO5TuJlBQmgPE/DwnwKPMc6uDBiUoxR8VEGfygG7V782POSxIt95xlHNChJqsYHBI6A+DRMulF23oyUZFilgx0PYU8CfZaKhAkO3taWdhCk1eveOMckSjoiYjfw0z56nb6IqEu6GCWWTroe/7mnjPj32mJiWckPdZBHi6lQiR/tyZNU3UdVmBNBm249UmKkvHLNtR0qMMgSQHlYRW4QJIQgcKPIJG1OmutUydZNAFLdRiZ2UozDZ8PrSIlVVHeDCC2ULGtxFvJ+0Smy13F/vc/oYlx2aCtpG8fUFYTkQ1DdrxfByiNOpprdFCUrDG8e6pi1gyw06vBQ1UUb2EdpFTSWifFUCCLmrThxzYLkENoQyrRP1nPSEVdRsh0R3dgseSmGYRHE/O4A8FK6qjVejTXvZCv3N8RErh7q5ayO7EG/BJ1INjXasYliWI7nmpmuP3Gwiit+n7U8SnOeQccZpN9RFTryUGUlFUSmrcjRUsM3hxmo2e2oOEuEEiykyVV39TnNjgfrYYebvl24GVb29IFE5isoNT2hoqTGj0IdYTYVlOk/4gwZsYaYdIAdb4JXOKTnq56a39agt4os1XU2KNXzrJgHviB1mM6Kcb6xAbD9xB92gB1JMVYQojP0RntCnTj3aMx1BSnFWy2I106G2kSc02369I0+zQnV48++Tr0hnb9FmBhJ2d+ebxwjBVpIDvPvZlUOTdJncid66WqhV4ksVcN58tI6azi+586LFGHc72drjxy1njMKZdnFsC15JkHcxHN27r6ybVnHj5PAjeZVmOW6Soc/iPSF2dxvfOgfHp5sK/48RYvBXj2vqCddqp6nWRiWlJCQsf37XF8d6VqfcFO3dG2gd+BMjpPMwxwp9ThHVht9Tf2fdsSoMeOhrzDPIT2rXG9zvSXZWXjMK6eJ5SfunJ581RE78rk69LmkvompxKen/SJ3R/axovwMRzzMf2cMmjI8NjlfQ4fp9LDfgSmP44aoj8sOVOO3gdRiUnz6atHF3f4XD/tI7xyV1B9YzdxutszxUxmWZhR4sXP4C1q+R0/ep3qfgBXSVHfTITUW0aTojNBHrCCXxercvVkVi61q3F+ih6a7948WOoXluSYpQo3vTosO/cEuFJV4qzR31Z6uQ0uQR1VrNK/jZB49uUHi+X9+1hwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAD4e/4HOz6QqVwTxF4AAAAASUVORK5CYII=" alt="Logotipo da linguagem Java">
+            <figcaption>Figura 1: Logotipo de uma linguagem de programação</figcaption>
+        </figure>
+
+        <form>
+            <input type="text" id="p8" name="pergunta8" placeholder="Digite sua resposta...">
+        </form>
+    </section>
+
+    <!-- Tabela de pontuação -->
+    <section>
+        <h2>Tabela de pontuação</h2>
+
+        <table border="1">
+            <thead>
+                <tr>
+                    <th>Pontuação</th>
+                    <th>Avaliação</th>
+                </tr>
+            </thead>
+
+            <tbody>
+                <tr>
+                    <td>0-2</td>
+                    <td>Não desista! Cada tentativa é uma oportunidade de aprender!</td>
+                </tr>
+                <tr>
+                    <td>3-4</td>
+                    <td>Você ainda precisa melhorar. Estude mais programação!</td>
+                </tr>
+                <tr>
+                    <td>5-7</td>
+                    <td>Seu conhecimento está satisfatório!</td>
+                </tr>
+                <tr>
+                    <td>8</td>
+                    <td>Perfeito! Você está bem informado sobre programação!</td>
+                </tr>
+            </tbody>
+
+            <tfoot>
+                <tr>
+                    <td colspan="2">Boa sorte na próxima! Continue estudando!</td>
+                </tr>
+            </tfoot>
+        </table>
+    </section>
+
+    <!-- Respostas -->
+    <section>
+        <h2>Verifique suas respostas</h2>
+
+        <details>
+            <summary>Clique aqui para ver as respostas</summary>
+
+            <ol>
+                <li>HTML</li>
+                <li>Domínio</li>
+                <li>Exemplo de senha forte</li>
+                <li>1991</li>
+                <li>Javascript e Java</li>
+                <li>Arquivo .html</li>
+                <li>type</li>
+                <li>Java</li>
+            </ol>
+        </details>
+    </section>
+
+    <!-- Feedback -->
+    <section>
+        <h2>Nos dê o seu feedback</h2>
+
+        <form>
+            <fieldset>
+                <legend>Informações de contato</legend>
+
+                <label for="name">Nome:</label>
+                <input type="text" id="name" name="name"><br>
+
+                <label for="email">Email:</label>
+                <input type="email" id="email" name="email"><br>
+
+                <label for="comentarios">Comentários:</label><br>
+                <textarea id="comentarios" name="comentarios" rows="4" cols="50" placeholder="Digite seu comentário aqui"></textarea><br>
+
+                <button type="button" onclick="alert('FEEDBACK ENVIADO')">
+                    Enviar feedback
+                </button>
+            </fieldset>
+        </form>
+    </section>
+
+</main>
+
+<footer>
+    <p>Quiz de programadores. Todos os direitos reservados.</p>
+    <p>Para conhecer outros quizzes: <a href="https://google.com" target="_blank">Clique aqui</a></p>
+</footer>
+
+</body>
+</html>
